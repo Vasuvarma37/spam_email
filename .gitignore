@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+dist/
+build/
+
+# Mac/OSX
+.DS_Store

@@ -1,0 +1,19 @@
+# ────────────────────────────────────────────
+# render.yaml — Render Blueprint
+# Defines the SpamShield AI backend service.
+# Commit this file to your GitHub repo root.
+# ────────────────────────────────────────────
+
+services:
+  - type: web
+    name: spamshield-api
+    runtime: docker
+    rootDir: backend          # Dockerfile lives in the backend/ subfolder
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PORT
+        value: "8000"

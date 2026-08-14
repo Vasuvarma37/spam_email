@@ -1,0 +1,122 @@
+/* ── EmailInput Component ── */
+
+.input-card {
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.input-card__label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.input-card__label-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.input-card__label-text svg {
+  width: 16px;
+  height: 16px;
+  color: var(--accent-2);
+}
+
+.input-card__char-count {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.input-card__textarea {
+  width: 100%;
+  min-height: 180px;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  padding: 16px 18px;
+  resize: vertical;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.input-card__textarea::placeholder {
+  color: var(--text-muted);
+}
+.input-card__textarea:focus {
+  border-color: var(--accent-2);
+  box-shadow: 0 0 0 3px rgba(124,58,237,0.2);
+}
+
+/* Sample email chips */
+.input-card__samples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  margin-bottom: 20px;
+}
+.input-card__samples-label {
+  width: 100%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+.chip {
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.chip--spam {
+  border-color: rgba(255,65,108,0.4);
+  background: rgba(255,65,108,0.1);
+  color: #ff6b8a;
+}
+.chip--spam:hover {
+  background: rgba(255,65,108,0.2);
+  box-shadow: 0 0 12px rgba(255,65,108,0.3);
+}
+.chip--ham {
+  border-color: rgba(56,239,125,0.4);
+  background: rgba(56,239,125,0.08);
+  color: #38ef7d;
+}
+.chip--ham:hover {
+  background: rgba(56,239,125,0.16);
+  box-shadow: 0 0 12px rgba(56,239,125,0.25);
+}
+
+.input-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.input-card__clear {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition);
+  font-family: inherit;
+}
+.input-card__clear:hover { color: var(--text-secondary); }

@@ -1,0 +1,75 @@
+/* ── Header Component ── */
+
+.header {
+  padding: 48px 0 32px;
+  text-align: center;
+  position: relative;
+}
+
+/* Floating orb behind the icon */
+.header__orb {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(124,58,237,0.25) 0%, transparent 70%);
+  pointer-events: none;
+  filter: blur(30px);
+}
+
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+  box-shadow: 0 8px 32px rgba(124,58,237,0.5), 0 0 0 1px rgba(255,255,255,0.1) inset;
+  margin: 0 auto 20px;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.header__logo:hover {
+  transform: translateY(-4px) rotate(3deg);
+  box-shadow: 0 16px 48px rgba(124,58,237,0.6), 0 0 0 1px rgba(255,255,255,0.12) inset;
+}
+.header__logo svg {
+  width: 38px;
+  height: 38px;
+  color: #fff;
+}
+
+.header__title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.header__subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  max-width: 480px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+.header__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 99px;
+  border: 1px solid rgba(56,239,125,0.25);
+  background: rgba(56,239,125,0.08);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #38ef7d;
+  letter-spacing: 0.04em;
+}
