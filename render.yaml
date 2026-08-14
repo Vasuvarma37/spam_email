@@ -9,7 +9,7 @@ services:
     name: spamshield-api
     runtime: docker
     rootDir: backend          # Dockerfile lives in the backend/ subfolder
-    dockerfilePath: ./backend/Dockerfile
+    dockerfilePath: ./Dockerfile
     plan: free
     healthCheckPath: /health
     envVars:
